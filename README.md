@@ -1,5 +1,9 @@
 # Full Cost of Air Travel in the California Corridor
 
+## Contribution
+
+This paper estimates the complete cost of domestic air travel in the California corridor, integrating carrier, airport, air-traffic-control, user-time, congestion, noise, crash, and pollution costs. By distinguishing transfers from real resource costs and average from marginal costs, it provides an intermodal basis for infrastructure investment and pricing decisions.
+
 ## Bibliographic Information
 
 - Row ID: `paper-1999-01`
